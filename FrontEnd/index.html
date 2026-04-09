@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>SISTEMA DE VENTAS</title>
+    <link rel="stylesheet" href="estilos1.css" />
+  </head>
+  <body>
+    <div class="contenedor">
+      <h1>Sistema de Ventas</h1>
+
+      <form action="http://localhost/BackEnd/guardar_venta.php" method="POST">
+        <label for="producto">Producto:</label>
+        <input
+          type="text"
+          id="producto"
+          name="producto"
+          class="input-azul"
+          placeholder="Nombre del producto"
+          required
+        />
+
+        <label for="cantidad">Cantidad:</label>
+        <input
+          type="number"
+          id="cantidad"
+          name="cantidad"
+          class="input-azul"
+          min="1"
+          placeholder="0"
+          required
+        />
+
+        <label for="precio">Precio Unitario:</label>
+        <input
+          type="number"
+          id="precio"
+          name="precio"
+          class="input-azul"
+          min="0.01"
+          step="0.01"
+          placeholder="0.00"
+          required
+        />
+
+        <label for="total">Total:</label>
+        <input
+          type="number"
+          id="total"
+          name="total"
+          class="input-azul total"
+          placeholder="0.00"
+          readonly
+        />
+
+        <div class="fila-botones">
+          <button type="button" onclick="calcularTotal()">Calcular</button>
+          <button type="submit" class="secundario">Registrar</button>
+        </div>
+      </form>
+    </div>
+
+    <script>
+      function calcularTotal() {
+        let cantidad = document.getElementById("cantidad").value;
+        let precio = document.getElementById("precio").value;
+
+        if (cantidad && precio) {
+          let total = cantidad * precio;
+          document.getElementById("total").value = total.toFixed(2);
+        } else {
+          alert("Ingrese cantidad y precio");
+        }
+      }
+    </script>
+  </body>
+</html>

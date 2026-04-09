@@ -1,0 +1,95 @@
+css
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #cce7ff, #e6f2ff);
+    padding: 20px;
+}
+
+/* Contenedor tipo tarjeta */
+.contenedor {
+    width: 95%;
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 25px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.1);
+    min-height: 200px;
+}
+
+/* Título */
+h1 {    
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 22px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* Labels */
+label {
+    display: block;
+    margin-top: 15px;
+    font-size: 14px;
+    color: #555;
+    font-weight: bold;
+}
+
+/* Inputs mejorados */
+.input-azul {  
+    margin-top: 5px;
+    width: 100%;
+    padding: 10px;
+    background: linear-gradient(135deg, #007bff, #3399ff);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    outline: none;
+    transition: 0.3s;
+}
+
+/* Efecto al enfocar */
+.input-azul:focus {
+    box-shadow: 0 0 8px rgba(0,123,255,0.6);
+    transform: scale(1.02);
+}
+
+/* Botones en fila */
+.fila-botones {
+    margin-top: 20px;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+/* Botones modernos */
+button {
+    padding: 8px 18px;
+    cursor: pointer;
+    background: linear-gradient(135deg, #4CAF50, #45a049);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+/* Hover botón */
+button:hover {
+    background: linear-gradient(135deg, #45a049, #3d8b40);
+    transform: translateY(-2px);
+}
+
+/* Placeholder */
+::placeholder {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+/* Botón secundario (opcional) */
+button.secundario {
+    background: linear-gradient(135deg, #6c757d, #5a6268);
+}
+
+button.secundario:hover {
+    background: linear-gradient(135deg, #5a6268, #495057);
+}
